@@ -1,0 +1,12 @@
+{
+  "title": "HYN Tecnologia — Tecnologia que conecta",
+  "description": "A HYN conecta dados, sistemas e pessoas para transformar desafios em soluções digitais.",
+  "language": "pt-BR",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
