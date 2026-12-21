@@ -124,8 +124,8 @@ export default function App() {
 
   return (
     <div id="inicio">
-      <a href="#principal" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-10 focus:bg-paper focus:p-3">Ir para o conteúdo</a>
-      <header className="relative z-10 border-b-4 border-ink">
+      <a href="#principal" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-30 focus:bg-paper focus:p-3">Ir para o conteúdo</a>
+      <header className="sticky top-0 z-20 border-b-4 border-ink bg-paper">
         <div className="mx-auto flex min-h-[76px] max-w-[1440px] items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
           <a href="#inicio" aria-label="HYN Tecnologia — início" className="flex min-h-11 items-center gap-3">
             <Logo className="w-[44px]" />
@@ -184,7 +184,7 @@ export default function App() {
           </ul>
         </section>
 
-        <section id="sobre" tabIndex={-1} aria-labelledby="about-title" className="mt-16 scroll-mt-8 border-t-4 border-ink pt-5 sm:mt-20 lg:mt-24">
+        <section id="sobre" tabIndex={-1} aria-labelledby="about-title" className="mt-16 scroll-mt-24 border-t-4 border-ink pt-5 sm:mt-20 lg:mt-24">
           <SectionTag>SOBRE A HYN</SectionTag>
           <div className="mt-6 grid gap-5 pb-12 sm:pb-16 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,1fr)] lg:items-end lg:gap-12">
             <h2 id="about-title" className="min-w-0 font-sans text-[clamp(1.75rem,4.25vw,4.25rem)] leading-[1.25] font-extrabold tracking-tight">
@@ -195,7 +195,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="servicos" tabIndex={-1} aria-labelledby="services-title" className="scroll-mt-8 border-t-4 border-ink pt-5">
+        <section id="servicos" tabIndex={-1} aria-labelledby="services-title" className="scroll-mt-24 border-t-4 border-ink pt-5">
           <SectionTag>SERVIÇOS</SectionTag>
           <h2 id="services-title" className={`mt-5 ${sectionTitle}`}>O que fazemos.</h2>
           <div className="mt-7 grid gap-5 sm:mt-9 md:grid-cols-3">
@@ -209,7 +209,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="valores" tabIndex={-1} aria-labelledby="values-title" className="mt-16 scroll-mt-8 border-y-4 border-ink py-8 sm:mt-20 sm:py-10">
+        <section id="valores" tabIndex={-1} aria-labelledby="values-title" className="mt-16 scroll-mt-24 border-y-4 border-ink py-8 sm:mt-20 sm:py-10">
           <SectionTag>VALORES</SectionTag>
           <div className="mt-5 flex flex-wrap items-center justify-between gap-x-8 gap-y-6">
             <h2 id="values-title" className={sectionTitle}>Como pensamos.</h2>
@@ -219,7 +219,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="contato" tabIndex={-1} aria-labelledby="contact-title" className="mt-16 grid scroll-mt-8 border-4 border-ink bg-ink text-white sm:mt-20 md:grid-cols-[1fr_0.38fr]">
+        <section id="contato" tabIndex={-1} aria-labelledby="contact-title" className="mt-16 grid scroll-mt-24 border-4 border-ink bg-ink text-white sm:mt-20 md:grid-cols-[1fr_0.38fr]">
           <div className="p-5 py-8 sm:p-10 lg:p-12">
             <SectionTag inverse>CONTATO</SectionTag>
             <h2 id="contact-title" className={`mt-6 ${sectionTitle}`}>Vamos conversar?</h2>
